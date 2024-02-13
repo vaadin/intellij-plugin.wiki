@@ -23,3 +23,7 @@ There are 4 channels available in job configuration:
 - Stable - for official releases
 - beta, alpha - for pre-releases
 - pre-alpha - for testing
+
+## Marketplace Vaadin account
+
+Ask Marcin or Stepan for more information.
