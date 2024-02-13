@@ -26,4 +26,6 @@ There are 4 channels available in job configuration:
 
 ## Marketplace Vaadin account
 
+<img width="600" alt="Vaadin account on Marketplace" src="https://github.com/vaadin/intellij-plugin/assets/106965834/cd859f24-d6df-4df1-836a-44b7da4f9ffd">
+
 Ask Marcin or Stepan for more information.
