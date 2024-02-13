@@ -9,8 +9,9 @@
 Plugin should follow consistent versioning rules (MAJOR.MINOR.PATCH)
 
 There are multiple distribution channels available:
-- Stable, beta, alpha - official marketplace channels, visible by default to everyone
-- any other value - not publicly visible channels, [user must add it manually](https://plugins.jetbrains.com/docs/marketplace/custom-release-channels.html)
+- Stable - official marketplace channels, visible by default to everyone
+- beta, alpha, eap - popular common channel names available at `https://plugins.jetbrains.com/plugins/{beta, alpha, eap}/list`
+- any other value - also possible, see [custom release channels](https://plugins.jetbrains.com/docs/marketplace/custom-release-channels.html)
 
 ## Publishing using Bender job
 
