@@ -19,7 +19,7 @@ Easiest way is to use [intellij-plugin Bender job](https://bender.vaadin.com/bui
 
 <img width="850" alt="image" src="https://github.com/vaadin/intellij-plugin/assets/106965834/6be2fd60-8f00-4e74-8093-0701238eb4ee">
 
-There are 4 channels defined in plugin:
+There are 4 channels available in job configuration:
 - Stable - for official releases
 - beta, alpha - for pre-releases
 - pre-alpha - for testing
