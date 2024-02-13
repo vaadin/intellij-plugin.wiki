@@ -1,0 +1,23 @@
+## Read before you start
+
+⚠️  [Approval criteria](https://plugins.jetbrains.com/legal/approval-guidelines) - most important ⚠️ 
+
+[Best practices](https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html)
+
+[Approval guidelines](https://plugins.jetbrains.com/legal/approval-guidelines)
+
+Plugin should follow consistent versioning rules (MAJOR.MINOR.PATCH)
+
+There are multiple distribution channels available:
+- Stable, beta, alpha - official marketplace channels, visible by default to everyone
+- any other value - not publicly visible channels, [user must add it manually](https://plugins.jetbrains.com/docs/marketplace/custom-release-channels.html)
+
+## Publishing using Bender job
+
+Easiest way is to use [intellij-plugin Bender job](https://bender.vaadin.com/buildConfiguration/Copilot_IntellijPlugin_BuildPlugin)
+
+<img width="850" alt="image" src="https://github.com/vaadin/intellij-plugin/assets/106965834/6be2fd60-8f00-4e74-8093-0701238eb4ee">
+
+There are 4 channels defined in plugin:
+- Stable, beta, alpha
+- pre-alpha - not publicly available channel for internal testing
