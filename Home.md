@@ -38,4 +38,4 @@ Remember also to create user friendly [release notes](https://github.com/vaadin/
 
 ## Marketplace Vaadin account
 
-Ask Marcin or Stepan for more information.
+Ask marcin@vaadin.com or stepan@vaadin.com for more information.
