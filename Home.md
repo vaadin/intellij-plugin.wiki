@@ -25,6 +25,7 @@ Easiest way is to use [intellij-plugin Bender job](https://bender.vaadin.com/bui
 
 Channels are automatically picked based on `Plugin version`:
 - Stable - for official releases (MAJOR.MINOR.PATCH)
+- EAP - for early access previews
 
 After publication it is required to wait for JetBrains for approval:
 
@@ -35,6 +36,18 @@ After publication it is required to wait for JetBrains for approval:
 Remember also to create user friendly [release notes](https://github.com/vaadin/intellij-plugin/releases/new) based on tag that has been automatically created by Bender.
 
 <img width="600" alt="image" src="https://github.com/vaadin/copilot-internal/assets/106965834/f5adb584-3c19-4c24-a4c5-bea1a2585b35">
+
+## EAP (Early Access Preview)
+
+Each merged PR is automatically published to EAP channel.
+
+To use EAP versions add https://plugins.jetbrains.com/plugins/eap/list to Custom Plugin Repositories
+
+![image](https://github.com/user-attachments/assets/b8554690-8226-4f88-8b64-e5aec62688e8)
+
+Stable version has priority over EAP, so uninstall it and after that you will have EAP version available in Marketplace:
+
+![image](https://github.com/user-attachments/assets/e1810a53-a1d5-401a-a3a6-f5a69db7cf13)
 
 ## Marketplace Vaadin account
 
