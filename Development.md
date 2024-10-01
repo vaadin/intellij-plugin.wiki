@@ -1,8 +1,6 @@
-# intellij-plugin
-
 Available at https://plugins.jetbrains.com/plugin/23758-vaadin/
 
-## Read before you start
+# Read before you start
 
 ⚠️  [Approval criteria](https://plugins.jetbrains.com/legal/approval-guidelines) - most important ⚠️ 
 
@@ -17,7 +15,7 @@ There are multiple distribution channels available:
 - beta, alpha, eap - popular common channel names available at `https://plugins.jetbrains.com/plugins/{beta, alpha, eap}/list`
 - any other value - also possible, see [custom release channels](https://plugins.jetbrains.com/docs/marketplace/custom-release-channels.html)
 
-## Publishing using Bender job
+# Publishing using Bender job
 
 Easiest way is to use [intellij-plugin Bender job](https://bender.vaadin.com/buildConfiguration/Copilot_IntellijPlugin_BuildPlugin)
 
@@ -31,13 +29,13 @@ After publication it is required to wait for JetBrains for approval:
 
 <img width="600" alt="image" src="https://github.com/vaadin/copilot-internal/assets/106965834/7c86fbee-c42b-4f6b-99ec-28eeb4470bde">
 
-## Release notes
+# Release notes
 
 Remember also to create user friendly [release notes](https://github.com/vaadin/intellij-plugin/releases/new) based on tag that has been automatically created by Bender.
 
 <img width="600" alt="image" src="https://github.com/vaadin/copilot-internal/assets/106965834/f5adb584-3c19-4c24-a4c5-bea1a2585b35">
 
-## EAP (Early Access Preview)
+# EAP (Early Access Preview)
 
 Each merged PR is automatically published to EAP channel.
 
@@ -49,6 +47,6 @@ Stable version has priority over EAP, so uninstall it and after that you will ha
 
 ![image](https://github.com/user-attachments/assets/e1810a53-a1d5-401a-a3a6-f5a69db7cf13)
 
-## Marketplace Vaadin account
+# Marketplace Vaadin account
 
 Ask marcin@vaadin.com or stepan@vaadin.com for more information.
