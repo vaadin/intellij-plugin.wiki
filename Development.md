@@ -50,3 +50,7 @@ Stable version has priority over EAP, so uninstall it and after that you will ha
 # Marketplace Vaadin account
 
 Ask marcin@vaadin.com or stepan@vaadin.com for more information.
+
+# Debugging
+
+To have a look into Kotlin sources, you need to attach sources. Download proper branch from [IntelliJ repo](https://github.com/JetBrains/intellij-community) based on current `buildVersion` from `build.gradle.kts`. For `2023.3` branch will be `233`.
